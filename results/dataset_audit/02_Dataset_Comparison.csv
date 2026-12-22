@@ -1,0 +1,4 @@
+Dataset,Total_Records,Unique_Texts,Duplicate_Texts
+Original Corpus,19714,19714,0
+Training Dataset,10863,9906,957
+Testing Dataset,2000,2000,0

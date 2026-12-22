@@ -1,0 +1,2 @@
+file,revision,sha256,rows,blank_text,blank_label,unknown_label,repeated_valid_text_rows,conflicting_texts,unique_eligible,negative,neutral,positive,capacity_check
+MESocSentiment Corpus.csv,14cb8d9c5cbfbe6ff2b5041722bb4baaea10c4c1,67c6daa5500772e995d346b43a4432bfecc91cce602484add97769c93c65cf8d,19714,0,0,0,0,0,19714,1073,15422,3219,Enough candidates

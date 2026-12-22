@@ -1,0 +1,4 @@
+Sentiment,Original_Corpus,Training_Original,Training_Unique,Testing_Manual,Testing_MESocSentiment
+negative,1073,3621,3260,388,39
+neutral,15422,3621,3621,1386,1609
+positive,3219,3621,3025,226,352

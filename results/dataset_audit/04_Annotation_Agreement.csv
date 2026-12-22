@@ -1,0 +1,7 @@
+Metric,Value
+Total Records,2000.0
+Matching Annotations,1323.0
+Different Annotations,677.0
+Agreement Percentage,66.15
+Disagreement Percentage,33.85
+Cohens Kappa,0.191759

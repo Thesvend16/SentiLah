@@ -1,0 +1,9 @@
+Investigation,Count
+Training and testing overlap,0
+Corpus and training overlap,6000
+Corpus and testing overlap,2000
+Training texts outside corpus,3906
+Testing texts outside corpus,0
+Corpus texts absent from both splits,11714
+Conflicting training texts,0
+Eligible unique training records,9906

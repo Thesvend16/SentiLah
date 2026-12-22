@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.6775,
+  "macro_precision": 0.5727048143136125,
+  "macro_recall": 0.5179801521148114,
+  "macro_f1": 0.5143422058128103,
+  "negative": 164,
+  "neutral": 1495,
+  "positive": 341,
+  "invalid": 0,
+  "review": "OK",
+  "run": "E2",
+  "model": "Qwen/Qwen3-1.7B",
+  "prompt": "few-shot",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "load_s": 65.06067234799991,
+  "mean_s": 0.11404121926449844,
+  "posts_per_s": 8.768759282384353,
+  "peak_allocated_MiB": 3343.55322265625
+}

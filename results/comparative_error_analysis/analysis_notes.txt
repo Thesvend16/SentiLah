@@ -1,0 +1,6 @@
+Input ZIP SHA256 510b119ecb5355926a02144f03cff419a7fa4ffa90c3850605a6edc7eac9027d
+Manual labels, 2,000 matched posts. References from Notebook 01. Four Qwen runs from Notebook 04.
+Paired bootstrap resamples post IDs 2,000 times with seed 42. Intervals are unadjusted and exploratory.
+Performance and class F1 CSVs use fractions. Differences use percentage points. Timing excludes model loading.
+E4 versus E3 gains 19 positive hits, loses 14 negative and 3 neutral hits. Net gain 2.
+A class confusion does not establish its linguistic cause.

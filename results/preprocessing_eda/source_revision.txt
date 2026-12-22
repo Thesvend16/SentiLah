@@ -1,0 +1,2 @@
+14cb8d9c5cbfbe6ff2b5041722bb4baaea10c4c1
+Seed 42, SHA-256 ordering of 42:rowID, zero-based IDs. R = Train Set, T = Test Set.

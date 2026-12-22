@@ -1,0 +1,5 @@
+source,negative,neutral,positive
+Corpus,1073,15422,3219
+Train original,3621,3621,3621
+Train unique,3260,3621,3025
+Test manual,388,1386,226

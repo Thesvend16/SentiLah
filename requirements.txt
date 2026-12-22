@@ -1,0 +1,19 @@
+# SentiLah | Python 3.13 | Google Colab or a local NVIDIA GPU
+# In Colab, use the notebook setup cells and the bundled CUDA PyTorch.
+# Locally, install a CUDA-enabled PyTorch build for your GPU first.
+# The recorded GPU run used torch 2.14.1+cu130. The range allows other CUDA builds.
+torch>=2.6,<3
+transformers==4.57.3
+huggingface-hub>=0.34,<1
+safetensors>=0.4.3
+gradio==5.49.1
+
+# Evaluation and visualisation
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib>=3.9,<4
+tqdm>=4.66,<5
+ipython>=8
+
+# Git is needed for dataset retrieval. Colab provides google.colab.
